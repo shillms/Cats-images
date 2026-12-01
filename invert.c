@@ -30,12 +30,13 @@ int main( int argc, char *argv[]){
             byte = 255-byte;
             fwrite(&byte,1,1,out);
         }
-    }
         for (int p = 0;p<padding;p++){
             uint8_t pad;
             fread(&pad,1,1,in);
             fwrite(&pad,1,1,out);
         }
+    }
+
     fclose(in);
     fclose(out);
     return 0;
